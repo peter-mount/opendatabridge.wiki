@@ -72,3 +72,21 @@ Defines the destination RabbitMQ instance
 Contains:
 
 * credentials element holding the username/password
+
+# queue
+Defines a remote queue in ActiveMQ that we want to subscribe to
+
+<table>
+<tr><th>Attribute</th><th>Required</th><th>Default</th><th>Description</th></tr>
+<tr><td>queue</td><td>yes</td><td></td><td>The remote queue name</td></tr>
+</table>
+Contains one or more consumer definitions
+
+# topic
+Defines a remote topic in ActiveMQ that we want to subscribe to
+
+<table>
+<tr><th>Attribute</th><th>Required</th><th>Default</th><th>Description</th></tr>
+<tr><td>topic</td><td>yes</td><td></td><td>The remote topic name</td></tr>
+</table>
+Contains one or more consumer definitions
