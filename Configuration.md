@@ -40,17 +40,35 @@ Each one of these will also contain one or more topic or queue definitions which
 
 # Schema documentation
 
+## activemq
+Defines a source ActiveMQ instance
+
+<table>
+<tr><th>Attribute</th><th>Required</th><th>Default</th><th>Description</th></tr>
+<tr><td>hostname</td><td>yes</td><td></td><td>The remote hostname</td></tr>
+<tr><td>port</td><td>optional</td><td>61616</td><td>The port ActiveMQ is listening on</td><tr>
+<tr><td>clientId</td><td>optional</td><td>the username</td><td>clientId for durable subscribers</td></tr>
+<tr><td>disabled</td><td>optional</td><td>false</td><td>If true then this broker definition will be ignored</td></tr>
+</table>
+Contains:
+
+* credentials element holding the username/password
+* one or more topic or queue elements defining the source topic or queue to receive messages
+
 ## credentials
 The credentials that a message broker (activemq or rabbitmq) needs to authenticate. It consists of two child elements:
 * username - the remote username
 * password - the remote password
 
 ## rabbitmq
+Defines the destination RabbitMQ instance
+
 <table>
 <tr><th>Attribute</th><th>Required</th><th>Default</th><th>Description</th></tr>
 <tr><td>hostname</td><td>yes</td><td></td><td>The remote hostname</td></tr>
 <tr><td>port</td><td>optional</td><td>5672</td><td>The port RabbitMQ is listening on</td><tr>
+<tr><td>vhost</td><td>optional</td><td>/</td><td>The vhost</td></tr>
 </table>
 Contains:
-* credentials element holding the username/password
 
+* credentials element holding the username/password
