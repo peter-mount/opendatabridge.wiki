@@ -8,3 +8,6 @@ Full documentation is on the [Configuration] page however some example config's 
 
 * [[NetworkRail]] example of consuming the Network Rail NROD feeds
 * [[Darwin]] example of consuming the Rail Delivery Group's Darwin V16 feeds
+
+## Docker container
+A pre-built docker container is available as [area51/opendatabridge](https://hub.docker.com/r/area51/opendatabridge) some simple instructions on how to use that container is available on the [[Docker]] page.
