@@ -33,10 +33,7 @@ graphite will keep a count of the messages received over a period of time and su
 Note:
 
 1. This requires that you have an instance of carbon configured to connect to the same RabbitMQ broker.
-1. If carbon.conf has AMQP_METRIC_NAME_IN_BODY set to true then this also needs to be set to true
-so that the metric name is included in the message body, e.g. "metric value timestamp".
-If this is set to false then the body is just "value timestamp".
-In either case, the metric name is in the routing key.
+1. If carbon.conf has `AMQP_METRIC_NAME_IN_BODY` set to true then you need to include the `metricNameInBody="true"` attribute so that the metric name is included in the message body, e.g. "metric value timestamp".
 
 The default period for submitting to graphite/carbon is 10 seconds.
 
