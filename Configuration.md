@@ -1,6 +1,6 @@
 The bridge is configured using a single xml file.
 
-# Layout
+# config.xml
 The file starts with a single rabbitmq element declaring the destination message broker:
 
 ```xml
@@ -39,6 +39,9 @@ Each one of these will also contain one or more topic or queue definitions which
 ```
 
 # Schema documentation
+
+The following show the available attributes for the main elements within the configuration.
+The consumers for topic's and queue's are defined separately on the [[Consumers]] page.
 
 ## activemq
 Defines a source ActiveMQ instance
