@@ -26,3 +26,21 @@ This is obviously the most common consumer as it performs the actual bridge betw
 <tr><td>gzip</td><td>optional</td><td>false</td><td>If true then all binary messages will be decompressed</td></tr>
 </tr>
 </table>
+
+## log
+log will keep a count of the messages received over a period of time and write those values to the console.
+The default period for writing to the log is 60 seconds.
+
+This was originally used to submit metrics to Amazon Cloud Watch as that can extract metrics from an application's logs.
+
+<table>
+<tr><th>Attribute</th><th>Required</th><th>Default</th><th>Description</th></tr>
+<tr><td>label</td><td>yes</td><td></td><td>Text to prefix the message count in the log</td></tr>
+<tr><td>min</td><td>optional</td><td>1</td><td>
+              The minimum value this monitor will log events.
+              The default is 1 so we don't spam the logs.
+</td><tr>
+<tr><td>period</td><td>optional</td><td>60</td><td>The period in seconds between each count being logged</td></tr>
+<tr><td>initialDelay</td><td>optional</td><td>period</td><td>The initial period in seconds before the first count is logged.</td></tr>
+</tr>
+</table>
