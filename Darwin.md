@@ -26,7 +26,7 @@ All you need to do is fill in the blanks:
     </topic>
   </activemq>
 
-  <activemq hostname="kb-dist-261e4f.nationalrail.co.uk" disabled="true">
+  <activemq hostname="kb-dist-261e4f.nationalrail.co.uk">
     <credentials>
       <username>KB username from portal</username>
       <password>KB password from portal</password>
