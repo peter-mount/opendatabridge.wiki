@@ -40,6 +40,8 @@ Each one of these will also contain one or more topic or queue definitions which
 
 # Schema documentation
 
+The primary documentation for this file is in the [config.xsd](https://github.com/peter-mount/opendatabridge/blob/master/src/main/xsd/config.xsd) schema but this page makes that easier to read.
+
 The following show the available attributes for the main elements within the configuration.
 The consumers for topic's and queue's are defined separately on the [[Consumers]] page.
 
